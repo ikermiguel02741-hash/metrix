@@ -1,0 +1,24 @@
+name: Metrix
+options:
+  bundleIdPrefix: com.metrix
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Metrix:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: Metrix
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio]
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.metrix.player
+        SWIFT_VERSION: "5.0"
+        CODE_SIGNING_ALLOWED: "NO"
